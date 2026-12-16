@@ -1,21 +1,19 @@
-# yowayow-core
+# yowayow-open
 
-Zero-dependency ES modules (`>=18`) for 6,000-year Chinese astronomical calendar conversion, BaZi (Four Pillars) calculation, and Liuyao (Six Lines / Najia) hexagram structure & rule evaluation.
-
-Extracted from the deterministic calculation layer of [YOWAYOW](https://yowayow.com) so developers can run, inspect, and embed the math directly in Node.js, Edge/Workers, or browser runtimes without external npm dependencies or lookup tables.
+Open-source developer engines and standalone tools from [YOWAYOW](https://yowayow.com) — starting with zero-dependency ES modules (`>=18`) for 6,000-year Chinese astronomical calendar conversion, BaZi (Four Pillars) calculation, and Liuyao (Six Lines / Najia) hexagram structure & rule evaluation, with room for additional deterministic engines and developer utilities over time.
 
 [中文说明](#中文说明)
 
 ## Packages
 
-### 1. `packages/calendar-core` (`yowayow-core/calendar`, `yowayow-core/compat-lunar`)
+### 1. `packages/calendar-core` (`yowayow-open/calendar`, `yowayow-open/compat-lunar`)
 
 - **Range**: `-2999` to `3000` (astronomical years, spanning 6,000 years including the October 1582 Gregorian cutover).
 - **Astronomy & Calendar**: Meeus / ELP-based solar longitude and new-moon root-finding (`exactNewMoonByK`), 24 solar terms (`getSolarTermsOfYear`), lunar/solar bidirectional conversion (`solarToLunar`, `lunarToSolar`), true solar time (`toTrueSolarTime`), and full date inspection (`inspectDate`).
 - **BaZi / Four Pillars**: Year, Month, Day, Hour stems & branches (`getGanzhi`), TaiYuan (`getTaiYuan`), TaiXi (`getTaiXi`), MingGong (`getMingGong`), ShenGong (`getShenGong`), and `EightChar` / `computeYun` luck cycles (including late-Zi hour handling and sect rules).
 - **Drop-in Compatibility Layer**: `Solar`, `Lunar`, `LunarYear`, `EightChar`, `LunarUtil`, and `SolarUtil` compatible with common `lunar-javascript` usage patterns via `yowayow-core/compat-lunar`.
 
-### 2. `packages/liuyao-engine` (`yowayow-core/liuyao`)
+### 2. `packages/liuyao-engine` (`yowayow-open/liuyao`)
 
 - **Plate Builder (`plate.mjs`)**: Zero-dependency King Wen 64-hexagram (`KING_WEN_64`), Najia stem/branch/element mapping (`buildLiuyaoPlate`), and six spirits (`getSixSpirits`) combined with `calendar-core` stems/branches and void branches (`XunKong`).
 - **6-Stratum Rule DSL (`stratified-dsl.mjs`)**: Deterministic rule evaluation across Stratum 0–5 (`evaluatePlateCore`, `evaluateInquirySubgraph`, `evaluateCounterfactualCore`, `evaluateTimingWindowDelta`) over the canonical `64 × 64 × 12 × 60 = 2,949,120` plate space (`64` base hexagrams × `64` moving-line masks × `12` month branches × `60` day pillars).
@@ -105,7 +103,7 @@ console.log(plate.hexagram.name, subgraphs[0].targetTierLabel, delta.netDirectio
 
 ## 中文说明
 
-`yowayow-core` 是从 [YOWAYOW](https://yowayow.com) 确定性计算层抽离的零依赖 ES Module 开源引擎库，面向需要自行集成历法、八字或六爻排盘与规则推导的开发者。
+`yowayow-open` 是 [YOWAYOW](https://yowayow.com) 面向开发者的开源仓库，聚焦可独立运行与集成的确定性计算引擎和工程工具（目前包含跨 6000 年天文历法、八字与六爻规则引擎，后续也会陆续开放更多引擎与开发者组件）。
 
 ### 包含模块
 

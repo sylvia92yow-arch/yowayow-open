@@ -1,13 +1,13 @@
 {
-  "name": "yowayow-core",
+  "name": "yowayow-open",
   "version": "1.0.0",
-  "description": "Zero-dependency 6,000-year astronomical calendar, BaZi, and Liuyao exhaustive rule engine.",
+  "description": "Open-source engines and developer tools by YOWAYOW — zero-dependency 6,000-year astronomical calendar, BaZi, and Liuyao rule engine.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://yowayow.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sylvia92yow-arch/yowayow-core.git"
+    "url": "https://github.com/sylvia92yow-arch/yowayow-open.git"
   },
   "keywords": [
     "iching",
