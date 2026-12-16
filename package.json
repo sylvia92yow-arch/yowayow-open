@@ -1,0 +1,34 @@
+{
+  "name": "yowayow-core",
+  "version": "1.0.0",
+  "description": "Zero-dependency 6,000-year astronomical calendar, BaZi, and Liuyao exhaustive rule engine.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://yowayow.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sylvia92yow-arch/yowayow-core.git"
+  },
+  "keywords": [
+    "iching",
+    "liuyao",
+    "bazi",
+    "lunar-calendar",
+    "chinese-calendar",
+    "astronomy",
+    "solar-terms",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./packages/index.mjs",
+    "./calendar": "./packages/calendar-core/index.mjs",
+    "./compat-lunar": "./packages/calendar-core/compat-lunar.mjs",
+    "./liuyao": "./packages/liuyao-engine/index.mjs"
+  },
+  "scripts": {
+    "test": "node tests/calendar.test.mjs && node tests/liuyao.test.mjs"
+  }
+}
