@@ -132,4 +132,4 @@ node examples/03-overseas-timezone-dst.mjs
 
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) — free for personal and commercial use. If you use `yowayow-open` in a public product, article, or project, linking back to [YOWAYOW](https://yowayow.com) is appreciated (not required).
